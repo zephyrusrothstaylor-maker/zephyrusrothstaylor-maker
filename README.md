@@ -165,14 +165,14 @@ Halo, saya **Klein** — **Mahasiswa Teknik Geodesi** yang tertarik menjembatani
       <img src="https://img.shields.io/badge/GitHub-FCE4EC?style=for-the-badge&logo=github&logoColor=C94C7C" alt="GitHub" />
     </picture>
   </a>
-
-  <!-- Hapus komentar di bawah ini dan ganti URL setelah siap menampilkan sosmed lainnya:
-  <a href="https://linkedin.com/in/username-kamu">
+  <a href="https://www.linkedin.com/in/javier-atha-hidayat/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-121629?style=for-the-badge&logo=linkedin&logoColor=F9A8D4" />
       <img src="https://img.shields.io/badge/LinkedIn-FCE4EC?style=for-the-badge&logo=linkedin&logoColor=C94C7C" alt="LinkedIn" />
     </picture>
   </a>
+
+  <!-- Hapus komentar di bawah ini dan ganti URL setelah siap menampilkan sosmed lainnya:
   <a href="https://x.com/username-kamu">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/X-121629?style=for-the-badge&logo=x&logoColor=F9A8D4" />
